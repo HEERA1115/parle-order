@@ -1,4 +1,4 @@
-# PESU ORDER - Parle Order App
+# PESU ORDER - Parler Order App
 
 Tamil Nadu style Parle order app!
 
