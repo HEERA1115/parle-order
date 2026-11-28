@@ -8,6 +8,6 @@ docker compose up --build
 Open http://localhost:3000
 
 ## Features
-- Order Parle-G, Milk, Tea
+- Order food, dosa,parotta
 - Tamil + English mix
 - Works on Mobile
